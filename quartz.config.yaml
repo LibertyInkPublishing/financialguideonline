@@ -60,7 +60,7 @@ plugins:
       condition: not-index
   # Home page: the latest updates under the hero
   - source: "@quartz-community/recent-notes"
-    enabled: true
+    enabled: false
     options:
       title: Latest Updates
       limit: 8
