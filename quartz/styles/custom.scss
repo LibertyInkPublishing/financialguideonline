@@ -492,3 +492,9 @@ body:not([data-slug="index"]):not([data-slug$="/index"]) {
     margin: 0;
   }
 }
+
+// ---------- No link / fold icons on headings (e.g. "Latest Updates") ----------
+article a[role="anchor"],
+article .heading-collapse-indicator {
+  display: none !important;
+}
