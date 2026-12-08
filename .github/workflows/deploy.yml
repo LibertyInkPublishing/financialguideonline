@@ -1,4 +1,4 @@
-name: Deploy Tax Guide Online to GitHub Pages
+name: Deploy Financial Guide Online to GitHub Pages
 
 on:
   push:
