@@ -34,7 +34,7 @@ views:
     sort:
       - property: date
         direction: DESC
-    limit: 12
+    limit: 20
 ```
 
 <p class="tgo-more"><a class="tgo-button" href="./updates/">See all updates →</a></p>
