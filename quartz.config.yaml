@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jackyzha0/quartz/v5/quartz/plugins/quartz-plugins.schema.json
+# Tax Guide Online — Quartz settings. Only the changes from Quartz's defaults are listed here.
+extends: default
+configuration:
+  pageTitle: Tax Guide Online
+  pageTitleSuffix: " | Tax Guide Online"
+  analytics: null
+  baseUrl: taxguideonline.com
+  theme:
+    typography:
+      title: Roboto
+      header: Roboto
+      body: Roboto
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#f9f6f4"
+        lightgray: "#e6dfd9"
+        gray: "#9a8f88"
+        darkgray: "#3d3632"
+        dark: "#312a26"
+        secondary: "#3f50b0"
+        tertiary: "#2c3a8c"
+        highlight: rgba(63, 80, 176, 0.08)
+        textHighlight: "#fff23688"
+      darkMode:
+        light: "#1b1917"
+        lightgray: "#3a3532"
+        gray: "#8a817b"
+        darkgray: "#ddd6d0"
+        dark: "#f2ede9"
+        secondary: "#8f9cf0"
+        tertiary: "#b4bdf6"
+        highlight: rgba(143, 156, 240, 0.12)
+        textHighlight: "#b3aa0288"
+plugins:
+  # Things a tax-update site doesn't need
+  - source: "@quartz-community/graph"
+    enabled: false
+  - source: "@quartz-community/backlinks"
+    enabled: false
+  - source: "@quartz-community/explorer"
+    enabled: false
+  - source: "@quartz-community/reader-mode"
+    enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/encrypted-pages"
+    enabled: false
+  # Posts are dated by the `date:` line at the top of each note
+  - source: "@quartz-community/created-modified-date"
+    options:
+      defaultDateType: created
+  # Home page: hide the page title and date (the hero has its own)
+  - source: "@quartz-community/article-title"
+    layout:
+      condition: not-index
+  - source: "@quartz-community/content-meta"
+    layout:
+      condition: not-index
+  # Home page: the latest updates under the hero
+  - source: "@quartz-community/recent-notes"
+    enabled: true
+    options:
+      title: Latest Updates
+      limit: 8
+      showTags: false
+      linkToMore: updates/
+      hideTagPages: true
+      hideFolderPages: true
+    layout:
+      position: afterBody
+      priority: 10
+      condition: is-index
+  - source: "@quartz-community/folder-page"
+    options:
+      showFolderCount: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: null
+        Discord Community: null
+        All Updates: /updates/
+        Liberty Publishing: https://libertyink.com
+layout:
+  byPageType:
+    content:
+      positions:
+        right: []
