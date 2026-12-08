@@ -14,3 +14,28 @@ description: Tax planning guide online updates from Liberty Publishing — IRS c
     <img src="./images/hero.jpg" alt="A team meeting in a bright, modern office">
   </div>
 </div>
+
+## Latest Updates
+
+```base
+filters:
+  and:
+    - file.inFolder("updates")
+    - file.name != "index"
+properties:
+  title:
+    displayName: Title
+views:
+  - type: cards
+    name: Latest Updates
+    order:
+      - title
+      - date
+      - description
+    sort:
+      - property: date
+        direction: DESC
+    limit: 8
+```
+
+<p class="tgo-more"><a class="tgo-button" href="./updates/">See all updates →</a></p>
