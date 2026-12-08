@@ -463,7 +463,7 @@ footer[data-quartz-component="Footer"] {
 // ---------- Article pages: narrower reading column ----------
 // Posts (not the home page or the All Tax Updates list) keep the full-width top bar,
 // but the breadcrumbs, title and text sit in a centered column for comfortable reading.
-body:not([data-slug="index"]):not([data-slug$="/index"]) {
+body:not([data-slug="index"]):not([data-slug$="/index"]):not([data-slug="order-forms"]) {
   .page-header > .popover-hint,
   .center.full-width > article {
     max-width: 44rem;
@@ -497,4 +497,92 @@ body:not([data-slug="index"]):not([data-slug$="/index"]) {
 article a[role="anchor"],
 article .heading-collapse-indicator {
   display: none !important;
+}
+
+// ---------- Order forms page (unlisted: reachable only by its link) ----------
+body[data-slug="order-forms"] {
+  .content-meta,
+  .breadcrumb-container,
+  .article-title {
+    display: none;
+  }
+}
+
+.of-intro {
+  text-align: center;
+  background: #efe9e4;
+  border-radius: 10px;
+  padding: 2rem 1.5rem 1.5rem;
+  margin: 0.5rem 0 2rem;
+
+  .of-logo {
+    width: min(320px, 80%);
+    height: auto;
+    margin: 0 auto 1rem;
+    border-radius: 0;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.of-group {
+  margin-bottom: 2.5rem;
+
+  h2 {
+    margin: 0 0 1rem;
+  }
+}
+
+.of-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+
+  @media (max-width: 800px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.of-card {
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  h3 {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+
+  .of-note {
+    margin: 0;
+    font-style: italic;
+    color: var(--gray);
+  }
+
+  .of-preview {
+    width: 100%;
+    height: 460px;
+    border: 1px solid var(--lightgray);
+    border-radius: 6px;
+    background: #fff;
+    margin: 0.25rem 0 0.5rem;
+  }
+
+  .tgo-button {
+    align-self: flex-start;
+  }
+}
+
+// ---------- Mobile: half the side padding ----------
+@media (max-width: 800px) {
+  .page[data-frame="full-width"] > #quartz-body .center.full-width {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
 }
