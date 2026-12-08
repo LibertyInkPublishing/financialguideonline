@@ -503,8 +503,14 @@ article .heading-collapse-indicator {
 body[data-slug="order-forms"] {
   .content-meta,
   .breadcrumb-container,
-  .article-title {
+  .article-title,
+  .page-header header .search {
     display: none;
+  }
+
+  // keep the light/dark switch on the right once the search bar is gone
+  .page-header header .flex-component {
+    justify-content: flex-end;
   }
 }
 
