@@ -1,4 +1,22 @@
-# Short-link redirects.
-# One per line: old-path  new-address
-# Example:  smithcpa  https://online.fliphtml5.com/edntn/abcd/
+# Short-link redirects (moved from the old Bluehost .htaccess).
+# One per line: old-path  new-address  (write a space in the old path as %20)
 # To add one, add a line and commit; the site rebuilds in about a minute.
+
+FlavinCPA                             https://online.fliphtml5.com/edntn/nluy/
+GunnCompany                           https://www.financialguideonline.com/
+FranchinoDeLargy                      https://financialguideonline.com/
+bowenlaw                              https://online.fliphtml5.com/edntn/aoir/
+pancocpa                              https://financialguideonline.com/
+centurybfs                            https://online.fliphtml5.com/edntn/choe/
+worthtax                              https://financialguideonline.com/
+kuhn                                  https://financialguideonline.com/
+Standard%20Tax%20Pocket%20Tables      https://online.fliphtml5.com/edntn/2027-Standard-Tax-Pocket-Tables/
+financial-planning-association-guide  https://online.fliphtml5.com/edntn/nley/
+entrepreneurs                         https://online.fliphtml5.com/edntn/2027-Entrepreneurs/
+investingforyourfuture                https://online.fliphtml5.com/edntn/2027-Investing-For-Your-Future_Pages/
+building-your-estate-plan             https://online.fliphtml5.com/edntn/2027-Building-Your-Estate-Plan_Pages/
+planning-for-retirement               https://online.fliphtml5.com/edntn/2027-Planning-For-Retirement_Page/
+McCabeGunn                            https://financialguideonline.com/
+SherringtonGroup                      https://online.fliphtml5.com/edntn/faxa/
+GCIM                                  https://financialguideonline.com/
+26-27eltriunfo                        https://online.fliphtml5.com/edntn/ysyp/
