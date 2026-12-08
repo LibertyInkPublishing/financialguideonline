@@ -268,7 +268,7 @@ footer[data-quartz-component="Footer"] > p {
   display: none;
 }
 
-// ---------- Latest updates (home): cards with a two-line excerpt ----------
+// ---------- Latest updates (home): cards with a three-line excerpt ----------
 .bases-inline {
   .bases-view-meta {
     display: none;
@@ -344,7 +344,7 @@ footer[data-quartz-component="Footer"] > p {
     color: var(--darkgray);
     line-height: 1.55;
     display: -webkit-box;
-    -webkit-line-clamp: 2;
+    -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
@@ -352,4 +352,24 @@ footer[data-quartz-component="Footer"] > p {
 
 .tgo-more {
   margin-top: 1.75rem;
+}
+
+// ---------- Discourage copying ----------
+// Text can't be selected or dragged; the search box still works.
+body {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+img {
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+input,
+textarea,
+.search-bar {
+  -webkit-user-select: text;
+  user-select: text;
 }
