@@ -610,3 +610,15 @@ html:has(body[data-slug="order-forms"]) {
     padding-right: 0.75rem;
   }
 }
+
+// All Updates page on phones: one column, title first, date below it
+@media (max-width: 800px) {
+  body[data-slug="updates/index"] li.section-li > .section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  body[data-slug="updates/index"] li.section-li > .section > .desc { order: 1; }
+  body[data-slug="updates/index"] li.section-li > .section > .meta { order: 2; margin: 0; }
+  body[data-slug="updates/index"] li.section-li > .section > .tags { display: none; }
+}
