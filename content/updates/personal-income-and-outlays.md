@@ -1,7 +1,7 @@
 ---
 title: "Personal Income and Outlays"
 date: 2025-03-28
-description: "Personal income increased $116.8 billion (0.5 percent at a monthly rate) in March, according to estimates released today by the U.S. Bureau of Economic…"
+description: "Personal income increased $116.8 billion (0.5 percent at a monthly rate) in March, according to estimates released today by the U.S. Bureau of Economic Analysis. Disposable personal income (DPI)—personal income less personal current taxes—increased $102.0…"
 aliases:
   - 2025/03/28/personal-income-and-outlays
   - 2025/03/28/personal-income-and-outlays/index

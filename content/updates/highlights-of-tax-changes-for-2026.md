@@ -1,7 +1,7 @@
 ---
 title: "Highlights of tax changes for 2026"
 date: 2025-11-14
-description: "The annual contribution limit for employees who participate in 401(k), 403(b), governmental 457 plans, and the federal government’s Thrift Savings Plan is…"
+description: "The annual contribution limit for employees who participate in 401(k), 403(b), governmental 457 plans, and the federal government’s Thrift Savings Plan is increased to $24,500, up from $23,500 for 2025. The limit on annual contributions to an IRA is…"
 aliases:
   - 2025/11/14/highlights-of-tax-changes-for-2026
   - 2025/11/14/highlights-of-tax-changes-for-2026/index

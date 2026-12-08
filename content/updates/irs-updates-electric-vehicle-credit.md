@@ -1,7 +1,7 @@
 ---
 title: "IRS Updates Electric Vehicle Credit"
 date: 2022-10-18
-description: "New Final Assembly Requirement If you are interested in claiming the tax credit available under section 30D (EV credit) for purchasing a new electric…"
+description: "New Final Assembly Requirement If you are interested in claiming the tax credit available under section 30D (EV credit) for purchasing a new electric vehicle after August 16, 2022 (which is the date that the Inflation Reduction Act of 2022 was enacted), a…"
 aliases:
   - 2022/10/18/irs-updates-electric-vehicle-credit
   - 2022/10/18/irs-updates-electric-vehicle-credit/index

@@ -1,7 +1,7 @@
 ---
 title: "2026 filing updates for seniors"
 date: 2026-07-30
-description: "There are some changes for the 2026 tax filing season that people who are 65 years of age and older should be aware of. The most recent being the enhanced…"
+description: "There are some changes for the 2026 tax filing season that people who are 65 years of age and older should be aware of. The most recent being the enhanced deduction for seniors. Enhanced deduction for seniors A new deduction that is in addition to the…"
 aliases:
   - 2026/07/30/2026-filing-updates-for-seniors
   - 2026/07/30/2026-filing-updates-for-seniors/index

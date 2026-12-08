@@ -1,7 +1,7 @@
 ---
 title: "How does AI affect the stock market?"
 date: 2023-03-09
-description: "Artificial Intelligence (AI) is having a major impact on almost every industry. Major investment companies have implemented AI but it has not reached the…"
+description: "Artificial Intelligence (AI) is having a major impact on almost every industry. Major investment companies have implemented AI but it has not reached the stage where human intervention, analysis, and decision making can be entirely eliminated. Some experts…"
 aliases:
   - 2023/03/09/how-does-ai-affect-the-stock-market
   - 2023/03/09/how-does-ai-affect-the-stock-market/index

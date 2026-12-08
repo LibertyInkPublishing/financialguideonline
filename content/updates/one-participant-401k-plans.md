@@ -1,7 +1,7 @@
 ---
 title: "One-Participant 401(k) Plans"
 date: 2023-08-04
-description: "The one-participant 401(k) plan isn’t a new type of 401(k) plan. It’s a traditional 401(k) plan covering a business owner with “no employees”, or that…"
+description: "The one-participant 401(k) plan isn’t a new type of 401(k) plan. It’s a traditional 401(k) plan covering a business owner with “no employees”, or that person and his or her spouse. These plans have the same rules and requirements as any other 401(k) plan.…"
 aliases:
   - 2023/08/04/one-participant-401k-plans
   - 2023/08/04/one-participant-401k-plans/index

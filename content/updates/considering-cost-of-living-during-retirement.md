@@ -1,7 +1,7 @@
 ---
 title: "Considering Cost of Living During Retirement"
 date: 2023-05-09
-description: "Cost of Living scores and indexes are a way to compare the overall price of goods and services between different areas of the United States. The national…"
+description: "Cost of Living scores and indexes are a way to compare the overall price of goods and services between different areas of the United States. The national average is established at 100, so when you look at a place’s COL Index you can instantly see how much…"
 aliases:
   - 2023/05/10/considering-cost-of-living-during-retirement
   - 2023/05/10/considering-cost-of-living-during-retirement/index

@@ -1,7 +1,7 @@
 ---
 title: "The Proposed Tax Cuts for Working Families Act: Estimated Budgetary and Distributional Effects"
 date: 2023-09-28
-description: "Introduction Under current law, the standard deduction, which is indexed to inflation, is currently $13,850 for single filers and $27,700 for married…"
+description: "Introduction Under current law, the standard deduction, which is indexed to inflation, is currently $13,850 for single filers and $27,700 for married taxpayers filing jointly. Beginning in 2026, the value of the standard deduction is scheduled to…"
 aliases:
   - 2023/09/28/the-proposed-tax-cuts-for-working-families-act-estimated-budgetary-and-distributional-effects
   - 2023/09/28/the-proposed-tax-cuts-for-working-families-act-estimated-budgetary-and-distributional-effects/index

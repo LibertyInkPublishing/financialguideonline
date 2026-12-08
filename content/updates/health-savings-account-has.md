@@ -1,7 +1,7 @@
 ---
 title: "Health Savings Account (HSA)"
 date: 2022-10-05
-description: "You are not eligible to make contributions to an HSA after you have Medicare. To avoid a tax penalty, you should make your last HSA contribution the month…"
+description: "You are not eligible to make contributions to an HSA after you have Medicare. To avoid a tax penalty, you should make your last HSA contribution the month before your Part A coverage begins. Premium-free Part A coverage will go back (retroactively) six (6)…"
 aliases:
   - 2022/10/06/health-savings-account-has
   - 2022/10/06/health-savings-account-has/index

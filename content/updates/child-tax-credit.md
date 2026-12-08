@@ -1,7 +1,7 @@
 ---
 title: "Child Tax Credit"
 date: 2022-09-30
-description: "Over the next ten years, the structure of the Child Tax Credit (CTC) is scheduled to change, complicating efforts to extend enhanced Child Tax Credit…"
+description: "Over the next ten years, the structure of the Child Tax Credit (CTC) is scheduled to change, complicating efforts to extend enhanced Child Tax Credit benefits or reform the Child Tax Credit for the long-term. Rather than take an all-or-nothing approach or…"
 aliases:
   - 2022/09/30/child-tax-credit
   - 2022/09/30/child-tax-credit/index

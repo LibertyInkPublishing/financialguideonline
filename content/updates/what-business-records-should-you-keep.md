@@ -1,7 +1,7 @@
 ---
 title: "What business records should you keep?"
 date: 2026-07-29
-description: "You may choose any recordkeeping system suited to your business that clearly shows your income and expenses. The business you are in affects the type of…"
+description: "You may choose any recordkeeping system suited to your business that clearly shows your income and expenses. The business you are in affects the type of records you need to keep for federal tax purposes. Your recordkeeping system should include a summary…"
 aliases:
   - 2026/07/29/what-business-records-should-you-keep
   - 2026/07/29/what-business-records-should-you-keep/index

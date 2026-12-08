@@ -1,7 +1,7 @@
 ---
 title: "IRS Launches New Web Page to Help Reduce Fraud"
 date: 2026-02-26
-description: "The Internal Revenue Service has announced the launch of a “new web” page that allows taxpayers to confidentially report suspected tax fraud, scams,…"
+description: "The Internal Revenue Service has announced the launch of a “new web” page that allows taxpayers to confidentially report suspected tax fraud, scams, evasion, or other tax-related illegal activities, as well as internal-facing improvements that will enhance…"
 aliases:
   - 2026/02/26/irs-launches-new-web-page-to-help-reduce-fraud
   - 2026/02/26/irs-launches-new-web-page-to-help-reduce-fraud/index

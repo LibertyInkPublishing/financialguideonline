@@ -1,7 +1,7 @@
 ---
 title: "Calculating the Deduction for Qualified Tips and Overtime Pay"
 date: 2026-01-15
-description: "The IRS has explained how to determine the amount of qualified tips, how to claim the deduction, up to $25,000, and the phaseout for modified adjusted gross…"
+description: "The IRS has explained how to determine the amount of qualified tips, how to claim the deduction, up to $25,000, and the phaseout for modified adjusted gross income greater than $150,000 ($300,000 for married taxpayers filing joint returns). Workers can…"
 aliases:
   - 2026/01/15/calculating-the-deduction-for-qualified-tips-and-overtime-pay
   - 2026/01/15/calculating-the-deduction-for-qualified-tips-and-overtime-pay/index

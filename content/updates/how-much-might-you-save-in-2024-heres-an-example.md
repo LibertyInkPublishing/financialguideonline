@@ -1,7 +1,7 @@
 ---
 title: "How much might you save in 2024 – Here’s an example"
 date: 2023-11-11
-description: "When the IRS raises federal income tax brackets, you might fall into a lower tax bracket than you did the year before — particularly if your income has…"
+description: "When the IRS raises federal income tax brackets, you might fall into a lower tax bracket than you did the year before — particularly if your income has stayed the same. Here is a basic example, if you made $45,000 in 2023, you would have fallen into the…"
 aliases:
   - 2023/11/12/how-much-might-you-save-in-2024-heres-an-example
   - 2023/11/12/how-much-might-you-save-in-2024-heres-an-example/index

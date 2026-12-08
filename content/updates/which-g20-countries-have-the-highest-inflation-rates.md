@@ -1,7 +1,7 @@
 ---
 title: "Which G20 countries have the highest inflation rates?"
 date: 2023-05-15
-description: "Americans have experienced higher inflation rates over the past two years. However, as difficult as it is for many individuals to pay for the necessities of…"
+description: "Americans have experienced higher inflation rates over the past two years. However, as difficult as it is for many individuals to pay for the necessities of life, many countries have inflation rates that are in the stratosphere. Argentina and Turkey are…"
 aliases:
   - 2023/05/15/which-g20-countries-have-the-highest-inflation-rates
   - 2023/05/15/which-g20-countries-have-the-highest-inflation-rates/index

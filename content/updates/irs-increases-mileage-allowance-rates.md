@@ -1,7 +1,7 @@
 ---
 title: "IRS Increases Mileage Allowance Rates"
 date: 2022-10-11
-description: "The Internal Revenue Service announced an increase in the optional standard mileage rate for the final 6 months of 2022. Taxpayers may use the optional…"
+description: "The Internal Revenue Service announced an increase in the optional standard mileage rate for the final 6 months of 2022. Taxpayers may use the optional standard mileage rates to calculate the deductible costs of operating an automobile for business and…"
 aliases:
   - 2022/10/11/irs-increases-mileage-allowance-rates
   - 2022/10/11/irs-increases-mileage-allowance-rates/index

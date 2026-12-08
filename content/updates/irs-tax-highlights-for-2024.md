@@ -1,7 +1,7 @@
 ---
 title: "IRS Tax Highlights for 2024"
 date: 2024-03-24
-description: "The tax year 2024 adjustments described below generally apply to income tax returns filed in 2025. The tax items for tax year 2024 of greatest interest to…"
+description: "The tax year 2024 adjustments described below generally apply to income tax returns filed in 2025. The tax items for tax year 2024 of greatest interest to most taxpayers include the following dollar amounts: The standard deduction for married couples…"
 aliases:
   - 2024/03/24/irs-tax-highlights-for-2024
   - 2024/03/24/irs-tax-highlights-for-2024/index

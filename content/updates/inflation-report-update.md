@@ -1,7 +1,7 @@
 ---
 title: "Inflation Report Update"
 date: 2022-10-06
-description: "The latest inflation report confirms that prices for just about everything continue to rise, with the Consumer Price Index (CPI) up 8.3 percent over the…"
+description: "The latest inflation report confirms that prices for just about everything continue to rise, with the Consumer Price Index (CPI) up 8.3 percent over the last year and many categories up even higher, including food (11.4 percent) and energy (23.8 percent).…"
 aliases:
   - 2022/10/06/inflation-report-update
   - 2022/10/06/inflation-report-update/index

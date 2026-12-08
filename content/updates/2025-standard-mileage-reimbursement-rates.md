@@ -1,7 +1,7 @@
 ---
 title: "2025 Standard Mileage reimbursement Rates"
 date: 2024-12-20
-description: "The Internal Revenue Service announced that the optional standard mileage rate for automobiles driven for business will increase by 3 cents in 2025, while…"
+description: "The Internal Revenue Service announced that the optional standard mileage rate for automobiles driven for business will increase by 3 cents in 2025, while the mileage rates for vehicles used for other purposes will remain unchanged from 2024. Optional…"
 aliases:
   - 2024/12/20/2025-standard-mileage-reimbursement-rates
   - 2024/12/20/2025-standard-mileage-reimbursement-rates/index

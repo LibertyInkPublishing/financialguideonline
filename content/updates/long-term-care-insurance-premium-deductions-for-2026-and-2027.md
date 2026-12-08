@@ -1,7 +1,7 @@
 ---
 title: "Long-Term Care Insurance: Premium Deductions for 2026 and 2027"
 date: 2026-12-01
-description: "Long-term-care insurance is an option that can be especially valuable in protecting your home and other assets. This is an insurance policy covering the…"
+description: "Long-term-care insurance is an option that can be especially valuable in protecting your home and other assets. This is an insurance policy covering the cost of care that may be needed later in life, which can be an important retirement and estate planning…"
 aliases:
   - 2026/12/01/long-term-care-insurance-premium-deductions-for-2026-and-2027
   - 2026/12/01/long-term-care-insurance-premium-deductions-for-2026-and-2027/index

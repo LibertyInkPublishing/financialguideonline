@@ -1,7 +1,7 @@
 ---
 title: "The Enhanced Deduction for Seniors"
 date: 2026-01-31
-description: "The enhanced deduction for seniors, which can be claimed whether they take the standard deduction or itemize; to claim the deduction, married couples must…"
+description: "The enhanced deduction for seniors, which can be claimed whether they take the standard deduction or itemize; to claim the deduction, married couples must file jointly. To qualify for the enhanced deduction, the taxpayer (and/or the taxpayer’s spouse, if…"
 aliases:
   - 2026/01/31/the-enhanced-deduction-for-seniors
   - 2026/01/31/the-enhanced-deduction-for-seniors/index

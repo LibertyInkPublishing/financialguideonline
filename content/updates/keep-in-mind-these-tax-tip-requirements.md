@@ -1,7 +1,7 @@
 ---
 title: "Keep in Mind These Tax Tip Requirements"
 date: 2024-02-14
-description: "Here is a quick checklist to help our clients prepare for their 2023 tax returns during filing season. These easy tips will help make tax preparation…"
+description: "Here is a quick checklist to help our clients prepare for their 2023 tax returns during filing season. These easy tips will help make tax preparation smoother in 2024. Gather all necessary tax paperwork and records for accuracy to avoid missing a deduction…"
 aliases:
   - 2024/02/14/keep-in-mind-these-tax-tip-requirements
   - 2024/02/14/keep-in-mind-these-tax-tip-requirements/index

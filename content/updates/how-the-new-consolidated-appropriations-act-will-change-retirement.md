@@ -1,7 +1,7 @@
 ---
 title: "How the new Consolidated Appropriations Act will change retirement"
 date: 2022-12-30
-description: "The Senate passed a $1.7 trillion government funding bill (the Consolidated Appropriations Act, 2023) on December 22, sending the package to the House for a…"
+description: "The Senate passed a $1.7 trillion government funding bill (the Consolidated Appropriations Act, 2023) on December 22, sending the package to the House for a vote. Following House approval, the President is expected to sign the measure before government…"
 aliases:
   - 2022/12/30/how-the-new-consolidated-appropriations-act-will-change-retirement
   - 2022/12/30/how-the-new-consolidated-appropriations-act-will-change-retirement/index

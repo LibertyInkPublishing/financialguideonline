@@ -1,7 +1,7 @@
 ---
 title: "What Deductions Can I Take as an Owner of Rental Property?"
 date: 2023-04-08
-description: "If you receive rental income from the rental of a dwelling unit, there are certain rental expenses you may deduct on your tax return. These expenses may…"
+description: "If you receive rental income from the rental of a dwelling unit, there are certain rental expenses you may deduct on your tax return. These expenses may include mortgage interest, property tax, operating expenses, depreciation, and repairs. You can deduct…"
 aliases:
   - 2023/04/08/what-deductions-can-i-take-as-an-owner-of-rental-property
   - 2023/04/08/what-deductions-can-i-take-as-an-owner-of-rental-property/index

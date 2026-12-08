@@ -1,7 +1,7 @@
 ---
 title: "IRS Issues Final Regulations For Certain Charitable Remainder Annuity Trust Transactions"
 date: 2026-06-27
-description: "The Internal Revenue Service and the Department of the Treasury issued final regulations identifying certain arrangements purporting to be Charitable…"
+description: "The Internal Revenue Service and the Department of the Treasury issued final regulations identifying certain arrangements purporting to be Charitable Remainder Annuity Trusts (CRAT) as listed transactions. Material advisors and certain participants in…"
 aliases:
   - 2026/07/27/irs-issues-final-regulations-for-certain-charitable-remainder-annuity-trust-transactions
   - 2026/07/27/irs-issues-final-regulations-for-certain-charitable-remainder-annuity-trust-transactions/index

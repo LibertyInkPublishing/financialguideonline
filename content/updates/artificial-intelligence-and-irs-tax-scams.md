@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence and IRS Tax Scams"
 date: 2023-05-04
-description: "A bipartisan group of Senate Finance Committee members is raising concerns with the IRS over potential use of artificial intelligence (AI) to generate what…"
+description: "A bipartisan group of Senate Finance Committee members is raising concerns with the IRS over potential use of artificial intelligence (AI) to generate what they term persuasive, tailored messages to steal personal financial information. In a letter to IRS…"
 aliases:
   - 2023/05/04/artificial-intelligence-and-irs-tax-scams
   - 2023/05/04/artificial-intelligence-and-irs-tax-scams/index

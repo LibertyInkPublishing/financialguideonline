@@ -1,7 +1,7 @@
 ---
 title: "IRS New SECURE Act 2.0"
 date: 2023-01-03
-description: "On December 30, 2022 the President, as part of an omnibus spending bill, ‘SECURE 2.0’—the latest update to 2019’s Setting Every Community Up for Retirement…"
+description: "On December 30, 2022 the President, as part of an omnibus spending bill, ‘SECURE 2.0’—the latest update to 2019’s Setting Every Community Up for Retirement Enhancement (SECURE) Act—could have the greatest impact for workers enrolled in qualified employer…"
 aliases:
   - 2023/01/19/irs-new-secure-act-2-0
   - 2023/01/19/irs-new-secure-act-2-0/index

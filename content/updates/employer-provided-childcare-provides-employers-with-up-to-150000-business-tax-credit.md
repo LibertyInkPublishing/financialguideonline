@@ -1,7 +1,7 @@
 ---
 title: "Employer-Provided Childcare provides employers with up to $150,000 business tax credit"
 date: 2024-02-26
-description: "The Employer-Provided Childcare Tax Credit, is an incentive for businesses to provide child care services to their employees. This business tax credit helps…"
+description: "The Employer-Provided Childcare Tax Credit, is an incentive for businesses to provide child care services to their employees. This business tax credit helps employers fund employees with both child-care services and facilities. This tax credit is designed…"
 aliases:
   - 2024/02/26/employer-provided-childcare-provides-employers-with-up-to-150000-business-tax-credit
   - 2024/02/26/employer-provided-childcare-provides-employers-with-up-to-150000-business-tax-credit/index

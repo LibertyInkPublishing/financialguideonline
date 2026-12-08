@@ -1,7 +1,7 @@
 ---
 title: "Bonus Depreciation Phaseout"
 date: 2022-12-08
-description: "Under the TCJA, (The Tax Cuts and Jobs Act) qualified depreciable assets, or qualified property, are eligible for a bonus deduction rate of 100% for assets…"
+description: "Under the TCJA, (The Tax Cuts and Jobs Act) qualified depreciable assets, or qualified property, are eligible for a bonus deduction rate of 100% for assets placed in service after September 27, 2017, and before January 1, 2023. The bonus depreciation rate…"
 aliases:
   - 2022/12/08/bonus-depreciation-phaseout
   - 2022/12/08/bonus-depreciation-phaseout/index

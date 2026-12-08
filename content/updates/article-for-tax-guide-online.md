@@ -1,7 +1,7 @@
 ---
 title: "Article for Tax Guide Online"
 date: 2022-11-04
-description: "The 2023 Medicare tax rate is 2.9%. You’re typically responsible for paying half of this amount (1.45%), and your employer is responsible for the other…"
+description: "The 2023 Medicare tax rate is 2.9%. You’re typically responsible for paying half of this amount (1.45%), and your employer is responsible for the other half. American workers have taxes for Social Security and Medicare withheld from their paychecks.…"
 aliases:
   - 2022/11/04/article-for-tax-guide-online
   - 2022/11/04/article-for-tax-guide-online/index

@@ -1,7 +1,7 @@
 ---
 title: "Potential Federal Tax Legislation in 2027: What U.S. Taxpayers and Businesses Should Expect"
 date: 2026-12-07
-description: "Federal tax policy could become a major legislative issue in 2027 as Democrats take control of both chambers of Congress while President Donald Trump…"
+description: "Federal tax policy could become a major legislative issue in 2027 as Democrats take control of both chambers of Congress while President Donald Trump remains in office. This divided political landscape is expected to create significant obstacles to…"
 aliases:
   - 2026/12/08/potential-federal-tax-legislation-in-2027-what-u-s-taxpayers-and-businesses-should-expect
   - 2026/12/08/potential-federal-tax-legislation-in-2027-what-u-s-taxpayers-and-businesses-should-expect/index

@@ -1,7 +1,7 @@
 ---
 title: "The Special Depreciation Allowance for Qualified Production Property"
 date: 2026-02-07
-description: "The Department of the Treasury and the Internal Revenue Service has provided interim guidance for taxpayers regarding the “special depreciation allowance…"
+description: "The Department of the Treasury and the Internal Revenue Service has provided interim guidance for taxpayers regarding the “special depreciation allowance for qualified production property” enacted under the One, Big, Beautiful Bill. The Treasury and the…"
 aliases:
   - 2026/02/07/the-special-depreciation-allowance-for-qualified-production-property
   - 2026/02/07/the-special-depreciation-allowance-for-qualified-production-property/index

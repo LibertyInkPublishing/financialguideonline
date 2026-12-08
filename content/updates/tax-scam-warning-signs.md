@@ -1,7 +1,7 @@
 ---
 title: "Tax scam warning signs"
 date: 2025-05-28
-description: "Scammers mislead you about tax refunds, credits and payments. They pressure you for personal, financial or employment information or money. IRS…"
+description: "Scammers mislead you about tax refunds, credits and payments. They pressure you for personal, financial or employment information or money. IRS impersonators try to look like the IRS. Be very careful not to fall into the depths of a scam. Watch out for: A…"
 aliases:
   - 2025/05/28/tax-scam-warning-signs
   - 2025/05/28/tax-scam-warning-signs/index

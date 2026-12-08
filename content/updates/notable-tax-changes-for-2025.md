@@ -1,7 +1,7 @@
 ---
 title: "Notable tax changes for 2025"
 date: 2024-12-17
-description: "The tax year 2025 adjustments described below generally apply to income tax returns to be filed starting tax season 2026. The tax items for tax year 2025 of…"
+description: "The tax year 2025 adjustments described below generally apply to income tax returns to be filed starting tax season 2026. The tax items for tax year 2025 of greatest interest to many taxpayers include the following dollar amounts: Standard deductions. For…"
 aliases:
   - 2024/12/17/notable-tax-changes-for-2025
   - 2024/12/17/notable-tax-changes-for-2025/index

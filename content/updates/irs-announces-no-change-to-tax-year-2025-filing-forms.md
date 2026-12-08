@@ -1,7 +1,7 @@
 ---
 title: "IRS Announces no change to Tax Year 2025 Filing Forms"
 date: 2025-09-15
-description: "The Internal Revenue Service announced that, as part of its phased implementation of the One, Big, Beautiful Bill Act, there will be no changes to certain…"
+description: "The Internal Revenue Service announced that, as part of its phased implementation of the One, Big, Beautiful Bill Act, there will be no changes to certain information returns or withholding tables for Tax Year 2025 related to the new law. Key points for TY…"
 aliases:
   - 2025/09/15/irs-announces-no-change-to-tax-year-2025-filing-forms
   - 2025/09/15/irs-announces-no-change-to-tax-year-2025-filing-forms/index

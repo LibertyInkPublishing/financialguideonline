@@ -1,7 +1,7 @@
 ---
 title: "Adoption Tax Credit Update"
 date: 2026-08-17
-description: "Taxpayers who finalized an adoption in 2025 or started the adoption process before 2025, may qualify for the Adoption Tax Credit. Additionally, there have…"
+description: "Taxpayers who finalized an adoption in 2025 or started the adoption process before 2025, may qualify for the Adoption Tax Credit. Additionally, there have been significant changes to the tax credit under the One, Big, Beautiful Bill. Here’s an overview of…"
 aliases:
   - 2026/08/17/adoption-tax-credit-update
   - 2026/08/17/adoption-tax-credit-update/index

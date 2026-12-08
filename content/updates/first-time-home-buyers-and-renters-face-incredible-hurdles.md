@@ -1,7 +1,7 @@
 ---
 title: "First Time Home Buyers and Renters Face Incredible Hurdles"
 date: 2023-03-09
-description: "Supporters of affordable housing from around the country are pressing Senate tax writers to advance tax policy that they believe can play a major role in…"
+description: "Supporters of affordable housing from around the country are pressing Senate tax writers to advance tax policy that they believe can play a major role in addressing the current housing shortage. According to a new report from the National Association of…"
 aliases:
   - 2023/03/09/first-time-home-buyers-and-renters-face-incredible-hurdles
   - 2023/03/09/first-time-home-buyers-and-renters-face-incredible-hurdles/index

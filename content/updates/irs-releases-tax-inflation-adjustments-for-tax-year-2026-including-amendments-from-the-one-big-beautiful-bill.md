@@ -1,7 +1,7 @@
 ---
 title: "IRS releases tax inflation adjustments for tax year 2026, including amendments from the One, Big, Beautiful Bill"
 date: 2025-10-10
-description: "Notable changes under the One, Big, Beautiful Bill The tax year 2026 adjustments described below generally apply to tax returns filed in 2027. The tax items…"
+description: "Notable changes under the One, Big, Beautiful Bill The tax year 2026 adjustments described below generally apply to tax returns filed in 2027. The tax items for tax year 2026 of greatest interest to most taxpayers include the following dollar amounts…"
 aliases:
   - 2025/10/12/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill
   - 2025/10/12/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill/index

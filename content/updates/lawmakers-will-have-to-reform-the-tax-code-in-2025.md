@@ -1,7 +1,7 @@
 ---
 title: "Lawmakers Will Have to Reform the Tax Code in 2025"
 date: 2024-05-15
-description: "The 2017 Tax Cuts and Jobs Act (TCJA) reduced average tax burdens for taxpayers across the income spectrum by temporarily changing the structure of the…"
+description: "The 2017 Tax Cuts and Jobs Act (TCJA) reduced average tax burdens for taxpayers across the income spectrum by temporarily changing the structure of the individual income tax, including lower rates, wider brackets, a larger standard deduction and child tax…"
 aliases:
   - 2024/05/15/lawmakers-will-have-to-reform-the-tax-code-in-2025
   - 2024/05/15/lawmakers-will-have-to-reform-the-tax-code-in-2025/index

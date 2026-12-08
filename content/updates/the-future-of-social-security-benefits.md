@@ -1,7 +1,7 @@
 ---
 title: "The Future of Social Security Benefits"
 date: 2023-05-04
-description: "For the first time in decades, both the Social Security Trustees and the Congressional Budget Office project the retirement Trust Fund to be exhausted…"
+description: "For the first time in decades, both the Social Security Trustees and the Congressional Budget Office project the retirement Trust Fund to be exhausted within ten years. Today’s rising interest rates, and the worst inflation in 40 years is contributing to…"
 aliases:
   - 2023/05/04/the-future-of-social-security-benefits
   - 2023/05/04/the-future-of-social-security-benefits/index

@@ -1,7 +1,7 @@
 ---
 title: "Home Ownership – What We Can and Can’t Deduct"
 date: 2025-06-15
-description: "This section explains what expenses are deductible as a homeowner. It also points out what expenses are not deductible. There are three primary points for…"
+description: "This section explains what expenses are deductible as a homeowner. It also points out what expenses are not deductible. There are three primary points for consideration: state and local real estate taxes, sales taxes, and home mortgage interest.…"
 aliases:
   - 2025/06/15/home-ownership-what-we-can-and-cant-deduct
   - 2025/06/15/home-ownership-what-we-can-and-cant-deduct/index

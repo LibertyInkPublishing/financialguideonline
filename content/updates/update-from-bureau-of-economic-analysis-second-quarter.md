@@ -1,7 +1,7 @@
 ---
 title: "Update From Bureau of Economic Analysis Second Quarter"
 date: 2026-08-08
-description: "Personal income increased $115.1 billion (0.4 percent at a monthly rate) in July, according to estimates released today by the U.S. Bureau of Economic…"
+description: "Personal income increased $115.1 billion (0.4 percent at a monthly rate) in July, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income less personal current taxes—increased…"
 aliases:
   - 2026/08/08/update-from-bureau-of-economic-analysis-second-quarter
   - 2026/08/08/update-from-bureau-of-economic-analysis-second-quarter/index

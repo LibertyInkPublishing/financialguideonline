@@ -1,7 +1,7 @@
 ---
 title: "The beginning date for your first Required Minimum Distribution (RMD) withdrawal"
 date: 2026-06-05
-description: "IRAs (including SEPs and SIMPLE IRAs) April 1 of the year following the calendar year in which you reach age 73. 401(k), profit-sharing, 403(b), or other…"
+description: "IRAs (including SEPs and SIMPLE IRAs) April 1 of the year following the calendar year in which you reach age 73. 401(k), profit-sharing, 403(b), or other defined contribution plan Generally, April 1 following the later of the calendar year in which you…"
 aliases:
   - 2026/06/05/the-beginning-date-for-your-first-required-minimum-distribution-rmd-withdrawal
   - 2026/06/05/the-beginning-date-for-your-first-required-minimum-distribution-rmd-withdrawal/index

@@ -1,7 +1,7 @@
 ---
 title: "The Employee Retention Credit – Work with your CPA/Financial Advisor"
 date: 2023-08-08
-description: "Small businesses and tax-exempt organizations should avoid dealing with individuals promising big money returns with the Federal Employee Retention Credit.…"
+description: "Small businesses and tax-exempt organizations should avoid dealing with individuals promising big money returns with the Federal Employee Retention Credit. According to IRS regulations, the only way to claim the Employee Retention Credit is on a FEDERAL…"
 aliases:
   - 2023/08/09/the-employee-retention-credit-work-with-your-cpa-financial-advisor
   - 2023/08/09/the-employee-retention-credit-work-with-your-cpa-financial-advisor/index

@@ -1,7 +1,7 @@
 ---
 title: "Businesses and tax-exempt organizations that buy a qualified commercial clean vehicle may qualify for a clean vehicle tax credit of up to $40,000 under Internal Revenue Code (IRC) 45W."
 date: 2024-08-15
-description: "Credit amount These are the steps we use to calculate the credit amount: We find the maximum credit amount based on the gross vehicle weight rating (GVWR)…"
+description: "Credit amount These are the steps we use to calculate the credit amount: We find the maximum credit amount based on the gross vehicle weight rating (GVWR) of the vehicle: Less than 14,000 pounds (typically cars, vans, trucks, and similar passenger-sized…"
 aliases:
   - 2024/08/15/buy-a-qualified-commercial-clean-vehicle
   - 2024/08/15/buy-a-qualified-commercial-clean-vehicle/index

@@ -1,7 +1,7 @@
 ---
 title: "Bureau of Economic Analysis – Prices & Inflation"
 date: 2025-06-05
-description: "The prices you pay for goods and services change all the time – moving at different rates and even in different directions. Some prices may drop while…"
+description: "The prices you pay for goods and services change all the time – moving at different rates and even in different directions. Some prices may drop while others are going up. A price index is a way of looking beyond individual price tags to measure overall…"
 aliases:
   - 2025/06/05/bureau-of-economic-analysis-prices-inflation
   - 2025/06/05/bureau-of-economic-analysis-prices-inflation/index

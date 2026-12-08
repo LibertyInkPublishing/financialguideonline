@@ -1,7 +1,7 @@
 ---
 title: "The IRS issues 2024 mileage rates"
 date: 2023-11-18
-description: "Update: On December 14, 2023 the IRS issued mileage rates for use of a car (incl. vans, pickups or panel trucks) in 2024. These rates are effective from…"
+description: "Update: On December 14, 2023 the IRS issued mileage rates for use of a car (incl. vans, pickups or panel trucks) in 2024. These rates are effective from January 1, 2024 – December 31, 2024: 67 cents per mile driven for business use, up 1.5 cents from 2023.…"
 aliases:
   - 2023/12/18/the-irs-issues-2024-mileage-rates
   - 2023/12/18/the-irs-issues-2024-mileage-rates/index
