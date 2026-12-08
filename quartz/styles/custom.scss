@@ -399,3 +399,12 @@ textarea,
 .center.full-width {
   padding-bottom: 3rem !important;
 }
+
+// ---------- All Tax Updates list: dark titles instead of blue ----------
+.page-listing .section-li .desc a.internal {
+  color: var(--dark);
+  background: none;
+  &:hover {
+    color: var(--secondary);
+  }
+}
