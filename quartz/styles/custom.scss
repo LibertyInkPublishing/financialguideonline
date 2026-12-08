@@ -459,3 +459,15 @@ footer[data-quartz-component="Footer"] {
     }
   }
 }
+
+// ---------- Article pages: narrower reading column ----------
+// Posts (not the home page or the All Tax Updates list) keep the full-width top bar,
+// but the breadcrumbs, title and text sit in a centered column for comfortable reading.
+body:not([data-slug="index"]):not([data-slug$="/index"]) {
+  .page-header > .popover-hint,
+  .center.full-width > article {
+    max-width: 44rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
