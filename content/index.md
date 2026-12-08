@@ -8,7 +8,6 @@ description: Tax planning guide online updates from Liberty Publishing — IRS c
     <p class="tgo-kicker">Liberty Publishing</p>
     <h1 class="tgo-title">Tax Planning Guide</h1>
     <p class="tgo-subtitle">Online Updates</p>
-    <p class="tgo-lede">Unlock your financial future with expert strategies and comprehensive resources to help you achieve your financial goals.</p>
     <p class="tgo-actions"><a class="tgo-button" href="./updates/">See all updates</a></p>
   </div>
   <div class="tgo-hero-image">
