@@ -72,9 +72,10 @@ plugins:
       position: afterBody
       priority: 10
       condition: is-index
-  # One-column layout: site title + dark-mode switch across the top,
-  # search sits above "Latest Updates" (and below the article on other pages)
+  # One-column layout: search bar + dark-mode switch across the top
   - source: "@quartz-community/page-title"
+    enabled: false
+  - source: "@quartz-community/search"
     layout:
       position: header
       priority: 10
@@ -86,12 +87,6 @@ plugins:
       position: header
       priority: 20
       group: topbar
-  - source: "@quartz-community/search"
-    layout:
-      position: afterBody
-      priority: 5
-      group: null
-      groupOptions: null
   - source: "@quartz-community/spacer"
     enabled: false
   - source: "@quartz-community/folder-page"
