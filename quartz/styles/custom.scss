@@ -3,6 +3,53 @@
 
 @use "./variables.scss" as *;
 
+// ---------- One-column layout ----------
+.page[data-frame="full-width"] > #quartz-body .center.full-width {
+  max-width: 900px;
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  box-sizing: border-box;
+}
+
+footer[data-quartz-component="Footer"] {
+  width: 100%;
+  min-width: 0 !important;
+  justify-self: center;
+  max-width: 900px;
+  margin: 0 auto !important;
+  padding: 0 1.5rem 2rem;
+  box-sizing: border-box;
+}
+
+.page-header header {
+  align-items: center;
+  margin: 2rem 0 1rem;
+}
+
+.page-header header .page-title {
+  margin: 0;
+}
+
+// Search box above "Latest Updates"
+.page-footer .search {
+  max-width: none;
+  margin: 0.5rem 0 1.5rem;
+  .search-button {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    background: #fff;
+    border: 1px solid var(--lightgray);
+    border-radius: 6px;
+  }
+}
+
+:root[saved-theme="dark"] .page-footer .search .search-button {
+  background: var(--light);
+}
+
 // ---------- General ----------
 body {
   -webkit-font-smoothing: antialiased;
@@ -88,7 +135,7 @@ article img {
   padding: 2.5rem 2.25rem;
   margin: 0.5rem 0 2rem;
 
-  @media (max-width: 1100px) {
+  @media (max-width: 700px) {
     grid-template-columns: 1fr;
     padding: 2rem 1.5rem;
     background: #efe9e4;
@@ -212,4 +259,9 @@ article .tgo-title {
 .page-listing ul.section-ul > li {
   border-bottom: 1px solid var(--lightgray);
   padding: 0.6rem 0;
+}
+
+// ---------- Footer: links only ----------
+footer[data-quartz-component="Footer"] > p {
+  display: none;
 }
