@@ -58,6 +58,13 @@ html {
   font-size: 112%;
 }
 
+// Font names must be quoted when they contain a number ("Source Sans 3")
+:root:root {
+  --bodyFont: "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif !important;
+  --headerFont: "Merriweather", Georgia, "Times New Roman", serif !important;
+  --titleFont: "Merriweather", Georgia, "Times New Roman", serif !important;
+}
+
 body {
   -webkit-font-smoothing: antialiased;
 }
