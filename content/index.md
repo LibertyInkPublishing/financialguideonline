@@ -5,7 +5,6 @@ description: Tax planning guide online updates from Liberty Publishing — IRS c
 
 <div class="tgo-hero">
   <div class="tgo-hero-text">
-    <p class="tgo-kicker">Liberty Publishing</p>
     <h1 class="tgo-title">Tax Planning Guide</h1>
     <p class="tgo-subtitle">Online Updates</p>
     <p class="tgo-actions"><a class="tgo-button" href="./updates/">See all updates</a></p>
