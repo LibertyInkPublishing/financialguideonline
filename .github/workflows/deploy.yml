@@ -33,15 +33,16 @@ jobs:
           count=0
           while read -r src dest _; do
             case "$src" in ''|\#*) continue ;; esac
-            if ! [[ "$src" =~ ^[A-Za-z0-9._-]+$ && "$dest" =~ ^https?://[^\"\<\>[:space:]]+$ ]]; then
+            if ! [[ "$src" =~ ^[A-Za-z0-9._%-]+$ && "$dest" =~ ^https?://[^\"\<\>[:space:]]+$ ]]; then
               echo "::warning::Skipped bad line: $src $dest"; continue
             fi
-            if [ -e "$OUT/$src.html" ]; then
+            name="${src//%20/ }"
+            if [ -e "$OUT/$name.html" ]; then
               echo "::warning::Skipped $src (a site page already uses that address)"; continue
             fi
             page="<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Redirecting…</title><meta name=\"robots\" content=\"noindex\"><link rel=\"canonical\" href=\"$dest\"><meta http-equiv=\"refresh\" content=\"0; url=$dest\"><script>location.replace(\"$dest\")</script></head><body><p>Redirecting to <a href=\"$dest\">$dest</a>…</p></body></html>"
-            printf '%s\n' "$page" > "$OUT/$src.html"
-            mkdir -p "$OUT/$src" && printf '%s\n' "$page" > "$OUT/$src/index.html"
+            printf '%s\n' "$page" > "$OUT/$name.html"
+            mkdir -p "$OUT/$name" && printf '%s\n' "$page" > "$OUT/$name/index.html"
             count=$((count+1))
           done < redirects.txt
           echo "Added $count redirects"
