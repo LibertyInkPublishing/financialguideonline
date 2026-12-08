@@ -5,7 +5,7 @@
 
 // ---------- One-column layout ----------
 .page[data-frame="full-width"] > #quartz-body .center.full-width {
-  max-width: 900px;
+  max-width: 1080px;
   min-width: 0;
   width: 100%;
   margin: 0 auto;
@@ -17,7 +17,7 @@ footer[data-quartz-component="Footer"] {
   width: 100%;
   min-width: 0 !important;
   justify-self: center;
-  max-width: 900px;
+  max-width: 1080px;
   margin: 0 auto !important;
   padding: 0 1.5rem 2rem;
   box-sizing: border-box;
@@ -28,14 +28,10 @@ footer[data-quartz-component="Footer"] {
   margin: 2rem 0 1rem;
 }
 
-.page-header header .page-title {
-  margin: 0;
-}
-
-// Search box above "Latest Updates"
-.page-footer .search {
+// Search bar across the top
+.page-header header .search {
   max-width: none;
-  margin: 0.5rem 0 1.5rem;
+  flex-grow: 1;
   .search-button {
     width: 100%;
     padding: 0.8rem 1rem;
@@ -46,7 +42,7 @@ footer[data-quartz-component="Footer"] {
   }
 }
 
-:root[saved-theme="dark"] .page-footer .search .search-button {
+:root[saved-theme="dark"] .page-header header .search .search-button {
   background: var(--light);
 }
 
