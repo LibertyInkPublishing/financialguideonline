@@ -19,13 +19,19 @@ footer[data-quartz-component="Footer"] {
   justify-self: center;
   max-width: 1080px;
   margin: 0 auto !important;
-  padding: 0 1.5rem 2rem;
+  // extra space above the footer links
+  padding: 1.8rem 1.5rem 2rem;
   box-sizing: border-box;
 }
 
+.page[data-frame="full-width"] .page-header {
+  margin-top: 0 !important;
+}
+
+// Space above the search bar (half of the original)
 .page-header header {
   align-items: center;
-  margin: 2rem 0 1rem;
+  margin: 3rem 0 1rem !important;
 }
 
 // Search bar across the top
@@ -260,4 +266,90 @@ article .tgo-title {
 // ---------- Footer: links only ----------
 footer[data-quartz-component="Footer"] > p {
   display: none;
+}
+
+// ---------- Latest updates (home): cards with a two-line excerpt ----------
+.bases-inline {
+  .bases-view-meta {
+    display: none;
+  }
+
+  .bases-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+
+    @media (max-width: 800px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .bases-card {
+    position: relative;
+    background: var(--light);
+    border: 1px solid var(--lightgray);
+    border-radius: 8px;
+    padding: 1.25rem 1.4rem;
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+
+    &:hover {
+      box-shadow: 0 10px 24px rgba(49, 42, 38, 0.1);
+      transform: translateY(-2px);
+    }
+  }
+
+  .bases-card-link {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: none !important;
+  }
+
+  .bases-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0;
+  }
+
+  .bases-card-row {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .bases-card-label {
+    display: none;
+  }
+
+  .bases-card-row[data-property="title"] {
+    order: 1;
+    font-size: 1.15rem;
+    line-height: 1.35;
+    font-weight: 600;
+    color: var(--dark);
+  }
+
+  .bases-card-row[data-property="date"] {
+    order: 3;
+    font-size: 0.9rem;
+    color: var(--gray);
+    margin-top: 0.25rem;
+  }
+
+  .bases-card-row[data-property="description"] {
+    order: 2;
+    font-size: 0.95rem;
+    color: var(--darkgray);
+    line-height: 1.55;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+.tgo-more {
+  margin-top: 1.75rem;
 }
