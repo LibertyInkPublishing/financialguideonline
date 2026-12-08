@@ -109,7 +109,7 @@ article img {
   display: inline-block;
   background: var(--secondary);
   color: #fff !important;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 0.9rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -167,19 +167,18 @@ article img {
 }
 
 article .tgo-title {
-  font-size: clamp(2rem, 3.4vw, 2.5rem);
-  line-height: 1.1;
-  font-weight: 700;
-  text-transform: uppercase;
+  font-size: clamp(2.2rem, 3.75vw, 2.75rem);
+  line-height: 1.15;
+  font-weight: 900;
   color: var(--dark);
   margin: 0;
 }
 
 .tgo-subtitle {
+  font-family: var(--headerFont);
   font-size: clamp(1.6rem, 2.8vw, 2.05rem);
-  line-height: 1.15;
+  line-height: 1.2;
   font-weight: 700;
-  text-transform: uppercase;
   color: var(--secondary);
   margin-top: 0.4rem !important;
 }
@@ -330,9 +329,10 @@ footer[data-quartz-component="Footer"] > p {
 
   .bases-card-row[data-property="title"] {
     order: 1;
-    font-size: 1.15rem;
-    line-height: 1.35;
-    font-weight: 600;
+    font-family: var(--headerFont);
+    font-size: 1.1rem;
+    line-height: 1.4;
+    font-weight: 700;
     color: var(--dark);
   }
 
@@ -345,7 +345,7 @@ footer[data-quartz-component="Footer"] > p {
 
   .bases-card-row[data-property="description"] {
     order: 2;
-    font-size: 0.95rem;
+    font-size: 1rem;
     color: var(--darkgray);
     line-height: 1.55;
     display: -webkit-box;
@@ -377,4 +377,18 @@ textarea,
 .search-bar {
   -webkit-user-select: text;
   user-select: text;
+}
+
+// ---------- No footer ----------
+// (the footer plugin is off; also drop the divider line that sat above it)
+.page[data-frame="full-width"] main > hr {
+  display: none;
+}
+
+.page[data-frame="full-width"] .page-footer:empty {
+  display: none;
+}
+
+.center.full-width {
+  padding-bottom: 3rem !important;
 }
