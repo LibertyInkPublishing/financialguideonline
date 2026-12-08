@@ -99,15 +99,16 @@ plugins:
   - source: "@quartz-community/folder-page"
     options:
       showFolderCount: false
-  # No footer
+  # Footer holds only the floating "back to top" button
   - source: "@quartz-community/footer"
-    enabled: false
+    enabled: true
     options:
       links:
         GitHub: null
         Discord Community: null
-        All Updates: https://libertyinkpublishing.github.io/taxguideonline/updates/
-        Liberty Publishing: https://libertyink.com
+        All Updates: null
+        Liberty Publishing: null
+        "↑": "#"
 layout:
   groups:
     topbar:
