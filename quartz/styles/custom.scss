@@ -408,3 +408,10 @@ textarea,
     color: var(--secondary);
   }
 }
+
+// ---------- Dates in bold (home cards, All Tax Updates list, post pages) ----------
+.bases-inline .bases-card-row[data-property="date"],
+.page-listing .section-li .meta,
+.content-meta {
+  font-weight: 700;
+}
