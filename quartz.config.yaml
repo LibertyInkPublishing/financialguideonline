@@ -8,9 +8,16 @@ configuration:
   baseUrl: taxguideonline.com
   theme:
     typography:
-      title: Roboto
-      header: Roboto
-      body: Roboto
+      title:
+        name: Merriweather
+        weights: [700, 900]
+      header:
+        name: Merriweather
+        weights: [700, 900]
+      body:
+        name: Source Sans 3
+        weights: [400, 600, 700]
+        includeItalic: true
       code: IBM Plex Mono
     colors:
       lightMode:
@@ -92,7 +99,9 @@ plugins:
   - source: "@quartz-community/folder-page"
     options:
       showFolderCount: false
+  # No footer
   - source: "@quartz-community/footer"
+    enabled: false
     options:
       links:
         GitHub: null
