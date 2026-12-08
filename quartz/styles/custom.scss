@@ -5,7 +5,7 @@
 
 // ---------- One-column layout ----------
 .page[data-frame="full-width"] > #quartz-body .center.full-width {
-  max-width: 1080px;
+  max-width: 1296px;
   min-width: 0;
   width: 100%;
   margin: 0 auto;
@@ -17,7 +17,7 @@ footer[data-quartz-component="Footer"] {
   width: 100%;
   min-width: 0 !important;
   justify-self: center;
-  max-width: 1080px;
+  max-width: 1296px;
   margin: 0 auto !important;
   // extra space above the footer links
   padding: 1.8rem 1.5rem 2rem;
@@ -53,6 +53,11 @@ footer[data-quartz-component="Footer"] {
 }
 
 // ---------- General ----------
+// All text 12% larger (everything is sized relative to this)
+html {
+  font-size: 112%;
+}
+
 body {
   -webkit-font-smoothing: antialiased;
 }
