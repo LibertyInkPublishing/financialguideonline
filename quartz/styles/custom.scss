@@ -550,7 +550,7 @@ html:has(body[data-slug="order-forms"]) {
 }
 
 .of-group {
-  margin-bottom: 2.5rem;
+  margin-bottom: 3rem; // 20% more space between the guide sections
 
   h2 {
     margin: 0 0 1rem;
@@ -560,7 +560,7 @@ html:has(body[data-slug="order-forms"]) {
 .of-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
+  gap: 1.5rem; // 20% more space between cards
 
   @media (max-width: 800px) {
     grid-template-columns: 1fr;
