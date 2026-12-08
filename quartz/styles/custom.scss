@@ -504,14 +504,28 @@ body[data-slug="order-forms"] {
   .content-meta,
   .breadcrumb-container,
   .article-title,
-  .page-header header .search {
+  .page-header header {
     display: none;
   }
 
-  // keep the light/dark switch on the right once the search bar is gone
-  .page-header header .flex-component {
-    justify-content: flex-end;
-  }
+  // Always light, even when a visitor chose the dark theme elsewhere on the site
+  color-scheme: light;
+  --light: #f9f6f4;
+  --lightgray: #e6dfd9;
+  --gray: #9a8f88;
+  --darkgray: #3d3632;
+  --dark: #312a26;
+  --secondary: #3f50b0;
+  --tertiary: #2c3a8c;
+  --highlight: rgba(63, 80, 176, 0.08);
+  --textHighlight: #fff23688;
+  background-color: #f9f6f4;
+  color: #3d3632;
+}
+
+html:has(body[data-slug="order-forms"]) {
+  background-color: #f9f6f4;
+  color-scheme: light;
 }
 
 .of-intro {
