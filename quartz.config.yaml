@@ -82,7 +82,10 @@ plugins:
   # One-column layout: search bar + dark-mode switch across the top
   - source: "@quartz-community/page-title"
     enabled: false
+  # Search covers titles and full article text; show the matching passage under each result
   - source: "@quartz-community/search"
+    options:
+      enablePreview: false
     layout:
       position: header
       priority: 10
