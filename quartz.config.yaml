@@ -1,11 +1,11 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/jackyzha0/quartz/v5/quartz/plugins/quartz-plugins.schema.json
-# Tax Guide Online — Quartz settings. Only the changes from Quartz's defaults are listed here.
+# Financial Guide Online — Quartz settings. Only the changes from Quartz's defaults are listed here.
 extends: default
 configuration:
-  pageTitle: Tax Guide Online
-  pageTitleSuffix: " | Tax Guide Online"
+  pageTitle: Financial Guide Online
+  pageTitleSuffix: " | Financial Guide Online"
   analytics: null
-  baseUrl: taxguideonline.com
+  baseUrl: financialguideonline.com
   theme:
     typography:
       title:
