@@ -1,6 +1,6 @@
 ---
 title: "IRS Simplifies Penalty Relief: Introduces Automatic Process For Eligible Taxpayers"
-date: 2026-07-28
+date: 2026-06-13
 description: "The Internal Revenue Service announced a new automatic process to provide penalty relief for taxpayers with a history of filing and paying on time, reducing the need for them to request assistance. The new Automatic Exemption from Penalty will replace the…"
 aliases:
   - 2026/07/28/irs-simplifies-penalty-relief-introduces-automatic-process-for-eligible-taxpayers
