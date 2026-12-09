@@ -1,6 +1,6 @@
 ---
 title: "Tax Guide Online Update June 1, 2026"
-date: 2026-06-01
+date: 2026-05-01
 description: "Distributions from a defined contribution plan for the payment of certified long-term care insurance premiums if certain disclosure requirements are met, including that the insurance policy issuer of the certified long-term care insurance must file an…"
 aliases:
   - 2026/06/01/tax-guide-online-update-june-1-2026
