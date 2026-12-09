@@ -1,6 +1,6 @@
 ---
 title: "Interest rates remain the same for the first quarter of 2026"
-date: 2025-11-14
+date: 2025-11-01
 description: "The Internal Revenue Service has announced that interest rates will remain the same for the calendar quarter beginning Jan. 1, 2026. For individuals, the rate for overpayments and underpayments will be 7% per year, compounded daily. The rates are as…"
 aliases:
   - 2025/11/14/interest-rates-remain-the-same-for-the-first-quarter-of-2026
