@@ -1,6 +1,6 @@
 ---
 title: "U.S. Economic Outlook for 2027: Growth, Innovation and Inflation Risks"
-date: 2026-12-01
+date: 2026-10-10
 description: "The U.S. economy is expected to maintain steady growth in 2027, although persistent inflation, higher interest rates, and geopolitical uncertainty will present significant challenges. Despite these headwinds, economists generally anticipate continued…"
 ---
 The U.S. economy is expected to maintain steady growth in 2027, although persistent inflation, higher interest rates, and geopolitical uncertainty will present significant challenges. Despite these headwinds, economists generally anticipate continued expansion rather than a recession.
