@@ -1,6 +1,6 @@
 ---
 title: "Social Security Update for 2027"
-date: 2026-12-07
+date: 2026-11-06
 description: "The Social Security Administration (SSA) has announced a 3.6% benefit increase for 2027. Social Security benefits include Old-Age, Survivors, and Disability Insurance (OASDI), and Supplemental Security Income (SSI). On average, Social Security retirement…"
 ---
 The Social Security Administration (SSA) has announced a 3.6% benefit increase for 2027. Social Security benefits include Old-Age, Survivors, and Disability Insurance (OASDI), and Supplemental Security Income (SSI). On average, Social Security retirement benefits will increase by $75 per month.
